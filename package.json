@@ -1,0 +1,12 @@
+{
+  "name": "the-backrooms-level-0",
+  "version": "1.0.0",
+  "description": "The Backrooms - Level 0 by JUDE6U (1-4P Multiplayer)",
+  "scripts": {
+    "cap:sync": "npx cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/core": "^6.0.0",
+    "@capacitor/android": "^6.0.0"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "appId": "com.jude6u.backrooms.level0",
+  "appName": "The Backrooms Level 0",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
